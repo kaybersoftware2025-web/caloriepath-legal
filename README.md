@@ -37,12 +37,12 @@ gh repo create caloriepath-legal --public --source=. --remote=origin --push
 
 ### 2. Enable GitHub Pages
 
-1. Open https://github.com/yagizkaan/caloriepath-legal/settings/pages
+1. Open https://github.com/kaybersoftware2025-web/caloriepath-legal/settings/pages
 2. Under **Source**, choose **Deploy from a branch**
 3. Branch: `main`, folder: `/ (root)`
 4. Save
 
-GitHub Pages will start building. The site will appear at `https://yagizkaan.github.io/caloriepath-legal/` first, before the custom domain takes effect.
+GitHub Pages will start building. The site will appear at `https://kaybersoftware2025-web.github.io/caloriepath-legal/` first, before the custom domain takes effect.
 
 ### 3. Set up the subdomain DNS record
 
@@ -52,7 +52,7 @@ In the DNS dashboard for `kaybersoftware.com` (Cloudflare, Namecheap, GoDaddy, w
 
 | Type  | Name          | Value                       | TTL    |
 |-------|---------------|-----------------------------|--------|
-| CNAME | `caloriepath` | `yagizkaan.github.io`       | Auto   |
+| CNAME | `caloriepath` | `kaybersoftware2025-web.github.io`       | Auto   |
 
 If your registrar uses Cloudflare with proxying enabled, set the proxy status to **DNS only** (the grey cloud) for this record — GitHub Pages handles its own TLS.
 
@@ -62,7 +62,7 @@ DNS usually propagates within minutes, sometimes up to a few hours. Verify with:
 
 ```bash
 dig caloriepath.kaybersoftware.com +short
-# expected: yagizkaan.github.io plus a few IPs
+# expected: kaybersoftware2025-web.github.io plus a few IPs
 ```
 
 Then back in GitHub Pages settings:
